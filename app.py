@@ -7,8 +7,6 @@ import base64
 import urllib.parse
 from datetime import date
 import requests
-import streamlit as st
-import streamlit.components.v1 as components
 from supabase import create_client
 from audio_engine import ANTHEM_TRACKS, generate_anthem_wav
 import time
