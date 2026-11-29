@@ -1,5 +1,4 @@
 import os
-import streamlit.components.v1 as _stc
 import json
 import uuid
 import io
